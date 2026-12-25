@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1087723982113",
+    "project_id": "geajao-new-2026",
+    "storage_bucket": "geajao-new-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087723982113:android:da7f670f0c12c94c278260",
+        "android_client_info": {
+          "package_name": "com.geajao.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1087723982113-ipcqevo5nedaiueqltav17is8ljakdcp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.geajao.app",
+            "certificate_hash": "d92765ecf678afecdd20f632e714e75da82dfefe"
+          }
+        },
+        {
+          "client_id": "1087723982113-v9vl3ue00l4cbi1iu9egr7qcbs8olf3t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiGrnpFZdqKtCsP4Af4hl3W0R63vQ0ni8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1087723982113-v9vl3ue00l4cbi1iu9egr7qcbs8olf3t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
