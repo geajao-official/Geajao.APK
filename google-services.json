@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "1087723982113-fma9bodtr0npk979p4tan39c7olej7gn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.geajao.app",
+            "certificate_hash": "6e84aec3b5b653e676307ae22d7153579098c03b"
+          }
+        },
+        {
           "client_id": "1087723982113-ipcqevo5nedaiueqltav17is8ljakdcp.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
